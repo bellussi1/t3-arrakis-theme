@@ -18,3 +18,7 @@ A prévia mostra só o fundo, renderizado fora do T3 Code.
 
 A fonte não vem junto: instale a [JetBrains Mono](https://www.jetbrains.com/lp/mono/) se ainda não tiver.
 Temas do T3 Code valem para web e desktop, não para o app mobile.
+
+## Licença
+
+[MIT](LICENSE)
